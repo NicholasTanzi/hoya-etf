@@ -55,17 +55,17 @@
       <div class="card">
         <div class="kpi-label">1Y Total Return (HOYA)</div>
         <div class="kpi-value" id="hoya-ret">—</div>
-        <div class="kpi-sub">Base: $17.89</div>
+        <div class="kpi-sub">Weekly Rebalanced</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">1Y Return (Buy &amp; Hold)</div>
+        <div class="kpi-value" id="bh-ret">—</div>
+        <div class="kpi-sub">Same Basket, No Rebalance</div>
       </div>
       <div class="card">
         <div class="kpi-label">1Y Return (SPY)</div>
         <div class="kpi-value" id="spy-ret">—</div>
         <div class="kpi-sub">S&amp;P 500 Benchmark</div>
-      </div>
-      <div class="card">
-        <div class="kpi-label">1Y Return (RSP)</div>
-        <div class="kpi-value" id="rsp-ret">—</div>
-        <div class="kpi-sub">Equal-Weight S&amp;P 500</div>
       </div>
     </div>
 
@@ -117,29 +117,29 @@
         fetch('data/rebalance_log.json')
       ]);
 
-      // Parse CSV
+      // Parse CSV (date, HOYA, HOYA_BH, SPY)
       const csvText = (await csvRes.text()).trim().split('\n').slice(1);
-      const dates = [], hoya = [], spy = [], rsp = [];
+      const dates = [], hoya = [], bh = [], spy = [];
       csvText.forEach(line => {
-        const [d, h, s, r] = line.split(',');
-        dates.push(d); hoya.push(+h); spy.push(+s); rsp.push(+r);
+        const [d, h, b, s] = line.split(',');
+        dates.push(d); hoya.push(+h); bh.push(+b); spy.push(+s);
       });
 
       const pct = (arr) => ((arr[arr.length - 1] / arr[0] - 1) * 100);
       const fmtPct = (v) => `<span class="${v >= 0 ? 'pos' : 'neg'}">${v >= 0 ? '+' : ''}${v.toFixed(2)}%</span>`;
 
       document.getElementById('hoya-ret').innerHTML = fmtPct(pct(hoya));
+      document.getElementById('bh-ret').innerHTML = fmtPct(pct(bh));
       document.getElementById('spy-ret').innerHTML = fmtPct(pct(spy));
-      document.getElementById('rsp-ret').innerHTML = fmtPct(pct(rsp));
 
       new Chart(document.getElementById('navChart'), {
         type: 'line',
         data: {
           labels: dates,
           datasets: [
-            { label: 'HOYA', data: hoya, borderColor: '#041E42', borderWidth: 2.5, pointRadius: 0 },
-            { label: 'SPY', data: spy, borderColor: '#63666A', borderWidth: 1.5, borderDash: [4, 4], pointRadius: 0 },
-            { label: 'RSP', data: rsp, borderColor: '#94a3b8', borderWidth: 1.5, pointRadius: 0 }
+            { label: 'HOYA (Weekly Rebalanced)', data: hoya, borderColor: '#041E42', borderWidth: 2.5, pointRadius: 0 },
+            { label: 'HOYA (Buy & Hold)', data: bh, borderColor: '#94a3b8', borderWidth: 1.75, pointRadius: 0 },
+            { label: 'SPY', data: spy, borderColor: '#63666A', borderWidth: 1.5, borderDash: [4, 4], pointRadius: 0 }
           ]
         },
         options: { responsive: true, interaction: { mode: 'index', intersect: false }, plugins: { legend: { position: 'top' } } }
@@ -171,17 +171,4 @@
         document.getElementById('reb-date').textContent = latest.date;
         const rBody = document.getElementById('rebalance-body');
         latest.trades.forEach(t => {
-          const badge = t.action === 'BUY' ? 'badge-buy' : 'badge-sell';
-          rBody.innerHTML += `<tr>
-            <td><strong>${t.ticker}</strong></td>
-            <td><span class="badge ${badge}">${t.action}</span></td>
-            <td>${t.shares.toFixed(4)}</td>
-            <td>$${t.value.toFixed(2)}</td>
-          </tr>`;
-        });
-      }
-    }
-    loadDashboard();
-  </script>
-</body>
-</html>
+          const badge = t.action === 'BUY
