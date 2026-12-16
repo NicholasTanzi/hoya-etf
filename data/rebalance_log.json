@@ -1,0 +1,662 @@
+[
+  {
+    "date": "2026-12-11",
+    "nav": 19.71,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "NKE",
+        "action": "SELL",
+        "shares": 0.001,
+        "value": 0.03
+      },
+      {
+        "ticker": "PNC",
+        "action": "BUY",
+        "shares": 0.0004,
+        "value": 0.08
+      },
+      {
+        "ticker": "AMZN",
+        "action": "SELL",
+        "shares": 0.0002,
+        "value": 0.05
+      },
+      {
+        "ticker": "SBUX",
+        "action": "BUY",
+        "shares": 0.0005,
+        "value": 0.06
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.0019,
+        "value": 0.13
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.02
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "SG",
+        "action": "BUY",
+        "shares": 0.0024,
+        "value": 0.03
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.05
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "nav": 20.39,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "SELL",
+        "shares": 0.0009,
+        "value": 0.05
+      },
+      {
+        "ticker": "NKE",
+        "action": "BUY",
+        "shares": 0.0045,
+        "value": 0.15
+      },
+      {
+        "ticker": "PNC",
+        "action": "BUY",
+        "shares": 0.0006,
+        "value": 0.13
+      },
+      {
+        "ticker": "AMZN",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.03
+      },
+      {
+        "ticker": "SBUX",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.03
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.0007,
+        "value": 0.05
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0007,
+        "value": 0.12
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "BUY",
+        "shares": 0.0006,
+        "value": 0.06
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0282,
+        "value": 0.39
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.04
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "nav": 20.01,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "SELL",
+        "shares": 0.0011,
+        "value": 0.07
+      },
+      {
+        "ticker": "NKE",
+        "action": "SELL",
+        "shares": 0.0047,
+        "value": 0.17
+      },
+      {
+        "ticker": "PNC",
+        "action": "SELL",
+        "shares": 0.0,
+        "value": 0.0
+      },
+      {
+        "ticker": "AMZN",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.03
+      },
+      {
+        "ticker": "SBUX",
+        "action": "SELL",
+        "shares": 0.0002,
+        "value": 0.02
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.0,
+        "value": 0.0
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "SG",
+        "action": "BUY",
+        "shares": 0.0179,
+        "value": 0.2
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0,
+        "value": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "nav": 19.19,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "SELL",
+        "shares": 0.0023,
+        "value": 0.12
+      },
+      {
+        "ticker": "NKE",
+        "action": "BUY",
+        "shares": 0.0044,
+        "value": 0.14
+      },
+      {
+        "ticker": "PNC",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.04
+      },
+      {
+        "ticker": "AMZN",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.02
+      },
+      {
+        "ticker": "SBUX",
+        "action": "SELL",
+        "shares": 0.0006,
+        "value": 0.06
+      },
+      {
+        "ticker": "FOXA",
+        "action": "BUY",
+        "shares": 0.0006,
+        "value": 0.04
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.04
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "SELL",
+        "shares": 0.0006,
+        "value": 0.06
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0092,
+        "value": 0.11
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0003,
+        "value": 0.08
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "nav": 20.47,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "SELL",
+        "shares": 0.0005,
+        "value": 0.03
+      },
+      {
+        "ticker": "NKE",
+        "action": "BUY",
+        "shares": 0.0016,
+        "value": 0.06
+      },
+      {
+        "ticker": "PNC",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.03
+      },
+      {
+        "ticker": "AMZN",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.03
+      },
+      {
+        "ticker": "SBUX",
+        "action": "SELL",
+        "shares": 0.0,
+        "value": 0.0
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.0004,
+        "value": 0.03
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0005,
+        "value": 0.1
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.02
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0011,
+        "value": 0.01
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "SELL",
+        "shares": 0.0002,
+        "value": 0.05
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "nav": 20.19,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "BUY",
+        "shares": 0.0018,
+        "value": 0.09
+      },
+      {
+        "ticker": "NKE",
+        "action": "BUY",
+        "shares": 0.0012,
+        "value": 0.05
+      },
+      {
+        "ticker": "PNC",
+        "action": "BUY",
+        "shares": 0.0003,
+        "value": 0.06
+      },
+      {
+        "ticker": "AMZN",
+        "action": "SELL",
+        "shares": 0.0004,
+        "value": 0.11
+      },
+      {
+        "ticker": "SBUX",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.001,
+        "value": 0.06
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0004,
+        "value": 0.07
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0104,
+        "value": 0.13
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0,
+        "value": 0.01
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "nav": 19.76,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "SELL",
+        "shares": 0.0008,
+        "value": 0.04
+      },
+      {
+        "ticker": "NKE",
+        "action": "SELL",
+        "shares": 0.0016,
+        "value": 0.06
+      },
+      {
+        "ticker": "PNC",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.02
+      },
+      {
+        "ticker": "AMZN",
+        "action": "BUY",
+        "shares": 0.0003,
+        "value": 0.07
+      },
+      {
+        "ticker": "SBUX",
+        "action": "SELL",
+        "shares": 0.0004,
+        "value": 0.04
+      },
+      {
+        "ticker": "FOXA",
+        "action": "BUY",
+        "shares": 0.0017,
+        "value": 0.11
+      },
+      {
+        "ticker": "COF",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.02
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0216,
+        "value": 0.24
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0009,
+        "value": 0.26
+      }
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "nav": 19.65,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "BUY",
+        "shares": 0.0018,
+        "value": 0.09
+      },
+      {
+        "ticker": "NKE",
+        "action": "SELL",
+        "shares": 0.0003,
+        "value": 0.01
+      },
+      {
+        "ticker": "PNC",
+        "action": "SELL",
+        "shares": 0.0003,
+        "value": 0.07
+      },
+      {
+        "ticker": "AMZN",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "SBUX",
+        "action": "SELL",
+        "shares": 0.0007,
+        "value": 0.07
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.0012,
+        "value": 0.08
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0,
+        "value": 0.0
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "SELL",
+        "shares": 0.0003,
+        "value": 0.03
+      },
+      {
+        "ticker": "SG",
+        "action": "BUY",
+        "shares": 0.0041,
+        "value": 0.04
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0004,
+        "value": 0.11
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "nav": 19.68,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "BUY",
+        "shares": 0.0006,
+        "value": 0.03
+      },
+      {
+        "ticker": "NKE",
+        "action": "SELL",
+        "shares": 0.0024,
+        "value": 0.09
+      },
+      {
+        "ticker": "PNC",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.04
+      },
+      {
+        "ticker": "AMZN",
+        "action": "BUY",
+        "shares": 0.0005,
+        "value": 0.14
+      },
+      {
+        "ticker": "SBUX",
+        "action": "SELL",
+        "shares": 0.001,
+        "value": 0.1
+      },
+      {
+        "ticker": "FOXA",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "COF",
+        "action": "BUY",
+        "shares": 0.0001,
+        "value": 0.02
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "SELL",
+        "shares": 0.0012,
+        "value": 0.12
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0035,
+        "value": 0.04
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "BUY",
+        "shares": 0.0003,
+        "value": 0.11
+      }
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "nav": 19.22,
+    "trades": [
+      {
+        "ticker": "ARMK",
+        "action": "BUY",
+        "shares": 0.0008,
+        "value": 0.05
+      },
+      {
+        "ticker": "NKE",
+        "action": "SELL",
+        "shares": 0.0006,
+        "value": 0.02
+      },
+      {
+        "ticker": "PNC",
+        "action": "BUY",
+        "shares": 0.0002,
+        "value": 0.04
+      },
+      {
+        "ticker": "AMZN",
+        "action": "SELL",
+        "shares": 0.0002,
+        "value": 0.06
+      },
+      {
+        "ticker": "SBUX",
+        "action": "BUY",
+        "shares": 0.0012,
+        "value": 0.1
+      },
+      {
+        "ticker": "FOXA",
+        "action": "BUY",
+        "shares": 0.0003,
+        "value": 0.02
+      },
+      {
+        "ticker": "COF",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.02
+      },
+      {
+        "ticker": "NSRGY",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.01
+      },
+      {
+        "ticker": "SG",
+        "action": "SELL",
+        "shares": 0.0089,
+        "value": 0.09
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "SELL",
+        "shares": 0.0001,
+        "value": 0.02
+      }
+    ]
+  }
+]
