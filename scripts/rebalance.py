@@ -5,7 +5,7 @@ import pandas as pd
 import yfinance as yf
 
 TICKERS = ["ARMK", "NKE", "PNC", "AMZN", "SBUX", "FOXA", "COF", "NSRGY", "SG", "GOOGL"]
-BENCHMARKS = ["SPY", "RSP"]
+BENCHMARKS = ["SPY"]
 INITIAL_NAV = 17.89  # Georgetown founding year!
 
 os.makedirs("data", exist_ok=True)
@@ -14,37 +14,36 @@ HOLDINGS_FILE = "data/holdings.json"
 LOG_FILE = "data/rebalance_log.json"
 
 def run_simulation():
-    # Fetch 1 year of historical daily closing prices
     start_date = (datetime.today() - timedelta(days=365)).strftime("%Y-%m-%d")
     all_symbols = TICKERS + BENCHMARKS
     raw_data = yf.download(all_symbols, start=start_date, progress=False)["Close"].dropna()
 
-    # Initialize equal-weight shares on Day 1
     first_prices = raw_data.iloc[0]
     target_dollar_per_stock = INITIAL_NAV / len(TICKERS)
-    shares = {t: target_dollar_per_stock / first_prices[t] for t in TICKERS}
 
-    # Scale benchmarks to start at INITIAL_NAV ($17.89) for an apples-to-apples chart
+    # Rebalanced portfolio shares (updates every Friday)
+    shares = {t: target_dollar_per_stock / first_prices[t] for t in TICKERS}
+    # Buy-and-Hold shares (frozen on Day 1, never rebalanced)
+    bh_shares = dict(shares)
+
     spy_scale = INITIAL_NAV / first_prices["SPY"]
-    rsp_scale = INITIAL_NAV / first_prices["RSP"]
 
     history_rows = []
     rebalance_logs = []
 
     for date, prices in raw_data.iterrows():
-        # Calculate current ETF NAV
         nav = sum(shares[t] * prices[t] for t in TICKERS)
+        bh_nav = sum(bh_shares[t] * prices[t] for t in TICKERS)
         spy_val = prices["SPY"] * spy_scale
-        rsp_val = prices["RSP"] * rsp_scale
 
         history_rows.append({
             "date": date.strftime("%Y-%m-%d"),
             "HOYA": round(nav, 4),
-            "SPY": round(spy_val, 4),
-            "RSP": round(rsp_val, 4)
+            "HOYA_BH": round(bh_nav, 4),
+            "SPY": round(spy_val, 4)
         })
 
-        # Rebalance every Friday (weekday == 4)
+        # Rebalance ONLY the active HOYA portfolio every Friday
         if date.weekday() == 4:
             target_val = nav / len(TICKERS)
             trades = []
@@ -65,10 +64,8 @@ def run_simulation():
                 "trades": trades
             })
 
-    # Save full history CSV
     pd.DataFrame(history_rows).to_csv(HISTORY_FILE, index=False)
 
-    # Save latest holdings & weights snapshot
     latest_prices = raw_data.iloc[-1]
     latest_nav = sum(shares[t] * latest_prices[t] for t in TICKERS)
     holdings_snapshot = []
@@ -91,7 +88,7 @@ def run_simulation():
         }, f, indent=2)
 
     with open(LOG_FILE, "w") as f:
-        json.dump(rebalance_logs[-10:][::-1], f, indent=2)  # Keep last 10 rebalances, newest first
+        json.dump(rebalance_logs[-10:][::-1], f, indent=2)
 
 if __name__ == "__main__":
     run_simulation()
