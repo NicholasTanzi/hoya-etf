@@ -13,7 +13,8 @@ A virtual, automated equal-weight ETF tracking 10 publicly traded companies tied
 * **Weighting Scheme:** Equal-weight ($10.00\%$ target per constituent)
 * **Rebalance Schedule:** Weekly, every **Friday at market close** (4:00 PM EST)
 * **Pricing Data:** Daily closing prices sourced via Yahoo Finance (`yfinance`)
-* **Benchmarks:** Compared against **SPY** (S&P 500) and **RSP** (Invesco S&P 500 Equal Weight ETF), scaled to a $17.89 starting value for apples-to-apples performance tracking.
+* **Benchmarks:** Compared against **SPY** (S&P 500), scaled to a $17.89 starting value for apples-to-apples performance tracking  
+Also compared against a **Buy & Hold** of underlyings (no rebalancing)
 
 ---
 
