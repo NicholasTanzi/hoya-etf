@@ -24,11 +24,11 @@ A virtual, automated equal-weight ETF tracking 10 publicly traded companies tied
 | **ARMK** | Aramark | Campus dining & hospitality provider | Consumer Services |
 | **NKE** | Nike | Official athletics apparel & Jordan Brand sponsor | Consumer Discretionary |
 | **PNC** | PNC Financial | On-campus banking partner (Hoya Card) | Financials |
-| **AMZN** | Amazon | HQ2 across the river in Arlington & campus ties | Tech / Retail |
+| **AMZN** | Amazon | Package lockers across campus & main hub (Leavey Center) | Tech / Retail |
 | **SBUX** | Starbucks | On-campus coffee locations (Leavey Center) | Consumer Discretionary |
 | **FOXA** | Fox Corporation | Big East Conference primary broadcast partner | Communication Services |
 | **COF** | Capital One | Capital One Arena (home of Georgetown Men's Basketball) | Financials |
-| **NSRGY** | Nestlé (US ADR) | US headquarters across the Potomac in Rosslyn | Consumer Staples |
+| **NSRGY** | Nestlé (US ADR) | US headquarters across the Potomac in Rosslyn (visible from Vil A) | Consumer Staples |
 | **SG** | Sweetgreen | Founded by Georgetown alumni on M Street | Consumer Discretionary |
 | **GOOGL** | Alphabet (Class A) | Georgetown's largest public equity holding | Communication Services / Tech |
 
