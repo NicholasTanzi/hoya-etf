@@ -171,4 +171,17 @@
         document.getElementById('reb-date').textContent = latest.date;
         const rBody = document.getElementById('rebalance-body');
         latest.trades.forEach(t => {
-          const badge = t.action === 'BUY
+          const badge = t.action === 'BUY' ? 'badge-buy' : 'badge-sell';
+          rBody.innerHTML += `<tr>
+            <td><strong>${t.ticker}</strong></td>
+            <td><span class="badge ${badge}">${t.action}</span></td>
+            <td>${t.shares.toFixed(4)}</td>
+            <td>$${t.value.toFixed(2)}</td>
+          </tr>`;
+        });
+      }
+    }
+    loadDashboard();
+  </script>
+</body>
+</html>
