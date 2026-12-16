@@ -1,1 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOYA | Hoya Equal Weight ETF</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --navy: #041E42;
+      --gray: #63666A;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --green: #16a34a;
+      --red: #dc2626;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: #1e293b; line-height: 1.5; }
+    header { background: var(--navy); color: white; padding: 1.5rem 2rem; border-bottom: 4px solid var(--gray); }
+    header h1 { font-size: 1.5rem; letter-spacing: 0.5px; }
+    header p { font-size: 0.9rem; color: #cbd5e1; margin-top: 0.25rem; }
+    .container { max-width: 1100px; margin: 2rem auto; padding: 0 1.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; }
+    .kpi-label { font-size: 0.8rem; text-transform: uppercase; color: var(--gray); font-weight: 600; }
+    .kpi-value { font-size: 1.75rem; font-weight: 700; color: var(--navy); margin-top: 0.25rem; }
+    .kpi-sub { font-size: 0.85rem; margin-top: 0.25rem; color: var(--gray); }
+    .pos { color: var(--green); font-weight: 600; }
+    .neg { color: var(--red); font-weight: 600; }
+    h2 { font-size: 1.15rem; color: var(--navy); margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { background: #f8fafc; color: var(--navy); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; }
+    tr:last-child td { border-bottom: none; }
+    .badge { display: inline-block; padding: 0.15rem 0.45rem; border-radius: 4px; font-size: 0.75rem; font-weight: 700; }
+    .badge-buy { background: #dcfce7; color: var(--green); }
+    .badge-sell { background: #fee2e2; color: var(--red); }
+    .note { font-size: 0.85rem; color: var(--gray); margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HOYA — Hoya Equal Weight ETF</h1>
+    <p>10-Stock Georgetown University Constituent Index • Equal-Weight (10.00%) • Rebalanced Weekly (Fridays)</p>
+  </header>
 
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <div class="kpi-label">HOYA NAV</div>
+        <div class="kpi-value" id="nav-val">—</div>
+        <div class="kpi-sub" id="as-of">As of —</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">1Y Total Return (HOYA)</div>
+        <div class="kpi-value" id="hoya-ret">—</div>
+        <div class="kpi-sub">Base: $17.89</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">1Y Return (SPY)</div>
+        <div class="kpi-value" id="spy-ret">—</div>
+        <div class="kpi-sub">S&amp;P 500 Benchmark</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">1Y Return (RSP)</div>
+        <div class="kpi-value" id="rsp-ret">—</div>
+        <div class="kpi-sub">Equal-Weight S&amp;P 500</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Growth of $17.89 (1-Year Simulated Backfill)</h2>
+      <canvas id="navChart" height="100"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Current Holdings &amp; Weight Drift</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Ticker</th>
+            <th>Price</th>
+            <th>Shares / Unit</th>
+            <th>Value</th>
+            <th>Current Weight</th>
+            <th>Target Weight</th>
+            <th>Drift</th>
+          </tr>
+        </thead>
+        <tbody id="holdings-body"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Latest Friday Rebalance Trades (<span id="reb-date">—</span>)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Ticker</th>
+            <th>Action</th>
+            <th>Shares</th>
+            <th>Trade Value</th>
+          </tr>
+        </thead>
+        <tbody id="rebalance-body"></tbody>
+      </table>
+      <p class="note">Virtual portfolio simulation for educational and portfolio demonstration purposes. No real capital is traded.</p>
+    </div>
+  </div>
+
+  <script>
+    async function loadDashboard() {
+      const [csvRes, holdRes, logRes] = await Promise.all([
+        fetch('data/nav_history.csv'),
+        fetch('data/holdings.json'),
+        fetch('data/rebalance_log.json')
+      ]);
+
+      // Parse CSV
+      const csvText = (await csvRes.text()).trim().split('\n').slice(1);
+      const dates = [], hoya = [], spy = [], rsp = [];
+      csvText.forEach(line => {
+        const [d, h, s, r] = line.split(',');
+        dates.push(d); hoya.push(+h); spy.push(+s); rsp.push(+r);
+      });
+
+      const pct = (arr) => ((arr[arr.length - 1] / arr[0] - 1) * 100);
+      const fmtPct = (v) => `<span class="${v >= 0 ? 'pos' : 'neg'}">${v >= 0 ? '+' : ''}${v.toFixed(2)}%</span>`;
+
+      document.getElementById('hoya-ret').innerHTML = fmtPct(pct(hoya));
+      document.getElementById('spy-ret').innerHTML = fmtPct(pct(spy));
+      document.getElementById('rsp-ret').innerHTML = fmtPct(pct(rsp));
+
+      new Chart(document.getElementById('navChart'), {
+        type: 'line',
+        data: {
+          labels: dates,
+          datasets: [
+            { label: 'HOYA', data: hoya, borderColor: '#041E42', borderWidth: 2.5, pointRadius: 0 },
+            { label: 'SPY', data: spy, borderColor: '#63666A', borderWidth: 1.5, borderDash: [4, 4], pointRadius: 0 },
+            { label: 'RSP', data: rsp, borderColor: '#94a3b8', borderWidth: 1.5, pointRadius: 0 }
+          ]
+        },
+        options: { responsive: true, interaction: { mode: 'index', intersect: false }, plugins: { legend: { position: 'top' } } }
+      });
+
+      // Load Holdings
+      const holdData = await holdRes.json();
+      document.getElementById('nav-val').textContent = `$${holdData.nav.toFixed(2)}`;
+      document.getElementById('as-of').textContent = `As of ${holdData.as_of}`;
+      const hBody = document.getElementById('holdings-body');
+      holdData.holdings.forEach(h => {
+        const drift = h.weight - h.target_weight;
+        const dClass = drift >= 0 ? 'pos' : 'neg';
+        hBody.innerHTML += `<tr>
+          <td><strong>${h.ticker}</strong></td>
+          <td>$${h.price.toFixed(2)}</td>
+          <td>${h.shares.toFixed(4)}</td>
+          <td>$${h.value.toFixed(2)}</td>
+          <td>${h.weight.toFixed(2)}%</td>
+          <td>${h.target_weight.toFixed(2)}%</td>
+          <td class="${dClass}">${drift >= 0 ? '+' : ''}${drift.toFixed(2)}%</td>
+        </tr>`;
+      });
+
+      // Load Latest Rebalance
+      const logs = await logRes.json();
+      if (logs.length > 0) {
+        const latest = logs[0];
+        document.getElementById('reb-date').textContent = latest.date;
+        const rBody = document.getElementById('rebalance-body');
+        latest.trades.forEach(t => {
+          const badge = t.action === 'BUY' ? 'badge-buy' : 'badge-sell';
+          rBody.innerHTML += `<tr>
+            <td><strong>${t.ticker}</strong></td>
+            <td><span class="badge ${badge}">${t.action}</span></td>
+            <td>${t.shares.toFixed(4)}</td>
+            <td>$${t.value.toFixed(2)}</td>
+          </tr>`;
+        });
+      }
+    }
+    loadDashboard();
+  </script>
+</body>
+</html>
