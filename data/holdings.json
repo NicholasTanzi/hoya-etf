@@ -1,85 +1,85 @@
 {
-  "as_of": "2026-12-22",
-  "nav": 20.09,
+  "as_of": "2026-12-24",
+  "nav": 20.07,
   "holdings": [
     {
       "ticker": "ARMK",
-      "shares": 0.03308,
-      "price": 60.68,
-      "value": 2.01,
-      "weight": 9.99,
+      "shares": 0.03275,
+      "price": 60.92,
+      "value": 2.0,
+      "weight": 9.94,
       "target_weight": 10.0
     },
     {
       "ticker": "NKE",
-      "shares": 0.06195,
-      "price": 32.62,
-      "value": 2.02,
-      "weight": 10.06,
+      "shares": 0.06135,
+      "price": 33.29,
+      "value": 2.04,
+      "weight": 10.18,
       "target_weight": 10.0
     },
     {
       "ticker": "PNC",
-      "shares": 0.00988,
-      "price": 200.08,
-      "value": 1.98,
-      "weight": 9.84,
+      "shares": 0.00978,
+      "price": 203.0,
+      "value": 1.99,
+      "weight": 9.9,
       "target_weight": 10.0
     },
     {
       "ticker": "AMZN",
-      "shares": 0.00744,
-      "price": 272.83,
-      "value": 2.03,
-      "weight": 10.11,
+      "shares": 0.00737,
+      "price": 274.21,
+      "value": 2.02,
+      "weight": 10.07,
       "target_weight": 10.0
     },
     {
       "ticker": "SBUX",
-      "shares": 0.01876,
-      "price": 104.72,
-      "value": 1.96,
-      "weight": 9.78,
+      "shares": 0.01857,
+      "price": 106.66,
+      "value": 1.98,
+      "weight": 9.87,
       "target_weight": 10.0
     },
     {
       "ticker": "FOXA",
-      "shares": 0.02875,
-      "price": 73.11,
-      "value": 2.1,
-      "weight": 10.46,
+      "shares": 0.02847,
+      "price": 74.13,
+      "value": 2.11,
+      "weight": 10.52,
       "target_weight": 10.0
     },
     {
       "ticker": "COF",
-      "shares": 0.01151,
-      "price": 169.88,
-      "value": 1.95,
-      "weight": 9.73,
+      "shares": 0.01139,
+      "price": 171.88,
+      "value": 1.96,
+      "weight": 9.76,
       "target_weight": 10.0
     },
     {
       "ticker": "NSRGY",
-      "shares": 0.02011,
-      "price": 99.34,
-      "value": 2.0,
-      "weight": 9.95,
+      "shares": 0.01992,
+      "price": 101.17,
+      "value": 2.01,
+      "weight": 10.04,
       "target_weight": 10.0
     },
     {
       "ticker": "SG",
-      "shares": 0.1594,
-      "price": 12.64,
-      "value": 2.01,
-      "weight": 10.03,
+      "shares": 0.15784,
+      "price": 12.28,
+      "value": 1.94,
+      "weight": 9.66,
       "target_weight": 10.0
     },
     {
       "ticker": "GOOGL",
-      "shares": 0.00696,
-      "price": 289.92,
+      "shares": 0.0069,
+      "price": 292.91,
       "value": 2.02,
-      "weight": 10.05,
+      "weight": 10.06,
       "target_weight": 10.0
     }
   ]
