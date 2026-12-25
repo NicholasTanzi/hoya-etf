@@ -1,18 +1,18 @@
 {
   "as_of": "2026-12-24",
-  "nav": 20.07,
+  "nav": 20.04,
   "holdings": [
     {
       "ticker": "ARMK",
-      "shares": 0.03275,
+      "shares": 0.0327,
       "price": 60.92,
-      "value": 2.0,
+      "value": 1.99,
       "weight": 9.94,
       "target_weight": 10.0
     },
     {
       "ticker": "NKE",
-      "shares": 0.06135,
+      "shares": 0.06125,
       "price": 33.29,
       "value": 2.04,
       "weight": 10.18,
@@ -20,15 +20,15 @@
     },
     {
       "ticker": "PNC",
-      "shares": 0.00978,
+      "shares": 0.00977,
       "price": 203.0,
-      "value": 1.99,
+      "value": 1.98,
       "weight": 9.9,
       "target_weight": 10.0
     },
     {
       "ticker": "AMZN",
-      "shares": 0.00737,
+      "shares": 0.00736,
       "price": 274.21,
       "value": 2.02,
       "weight": 10.07,
@@ -36,7 +36,7 @@
     },
     {
       "ticker": "SBUX",
-      "shares": 0.01857,
+      "shares": 0.01854,
       "price": 106.66,
       "value": 1.98,
       "weight": 9.87,
@@ -44,7 +44,7 @@
     },
     {
       "ticker": "FOXA",
-      "shares": 0.02847,
+      "shares": 0.02842,
       "price": 74.13,
       "value": 2.11,
       "weight": 10.52,
@@ -52,7 +52,7 @@
     },
     {
       "ticker": "COF",
-      "shares": 0.01139,
+      "shares": 0.01138,
       "price": 171.88,
       "value": 1.96,
       "weight": 9.76,
@@ -60,15 +60,15 @@
     },
     {
       "ticker": "NSRGY",
-      "shares": 0.01992,
-      "price": 101.17,
+      "shares": 0.01988,
+      "price": 101.3,
       "value": 2.01,
-      "weight": 10.04,
+      "weight": 10.05,
       "target_weight": 10.0
     },
     {
       "ticker": "SG",
-      "shares": 0.15784,
+      "shares": 0.15758,
       "price": 12.28,
       "value": 1.94,
       "weight": 9.66,
@@ -76,7 +76,7 @@
     },
     {
       "ticker": "GOOGL",
-      "shares": 0.0069,
+      "shares": 0.00688,
       "price": 292.91,
       "value": 2.02,
       "weight": 10.06,
