@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-18",
-    "nav": 19.53,
+    "nav": 19.64,
     "trades": [
       {
         "ticker": "ARMK",
@@ -54,7 +54,7 @@
       {
         "ticker": "SG",
         "action": "BUY",
-        "shares": 0.0091,
+        "shares": 0.0092,
         "value": 0.11
       },
       {
@@ -67,7 +67,7 @@
   },
   {
     "date": "2026-12-11",
-    "nav": 19.61,
+    "nav": 19.73,
     "trades": [
       {
         "ticker": "ARMK",
@@ -102,7 +102,7 @@
       {
         "ticker": "FOXA",
         "action": "SELL",
-        "shares": 0.0018,
+        "shares": 0.0019,
         "value": 0.13
       },
       {
@@ -120,7 +120,7 @@
       {
         "ticker": "SG",
         "action": "BUY",
-        "shares": 0.0023,
+        "shares": 0.0024,
         "value": 0.03
       },
       {
@@ -133,7 +133,7 @@
   },
   {
     "date": "2026-12-04",
-    "nav": 20.28,
+    "nav": 20.4,
     "trades": [
       {
         "ticker": "ARMK",
@@ -144,7 +144,7 @@
       {
         "ticker": "NKE",
         "action": "BUY",
-        "shares": 0.0044,
+        "shares": 0.0045,
         "value": 0.15
       },
       {
@@ -186,7 +186,7 @@
       {
         "ticker": "SG",
         "action": "SELL",
-        "shares": 0.028,
+        "shares": 0.0282,
         "value": 0.39
       },
       {
@@ -199,7 +199,7 @@
   },
   {
     "date": "2026-11-27",
-    "nav": 19.91,
+    "nav": 20.03,
     "trades": [
       {
         "ticker": "ARMK",
@@ -252,7 +252,7 @@
       {
         "ticker": "SG",
         "action": "BUY",
-        "shares": 0.0178,
+        "shares": 0.0179,
         "value": 0.2
       },
       {
@@ -265,7 +265,7 @@
   },
   {
     "date": "2026-11-20",
-    "nav": 19.09,
+    "nav": 19.21,
     "trades": [
       {
         "ticker": "ARMK",
@@ -276,7 +276,7 @@
       {
         "ticker": "NKE",
         "action": "BUY",
-        "shares": 0.0044,
+        "shares": 0.0045,
         "value": 0.14
       },
       {
@@ -318,7 +318,7 @@
       {
         "ticker": "SG",
         "action": "SELL",
-        "shares": 0.0091,
+        "shares": 0.0092,
         "value": 0.11
       },
       {
@@ -331,7 +331,7 @@
   },
   {
     "date": "2026-11-13",
-    "nav": 20.37,
+    "nav": 20.49,
     "trades": [
       {
         "ticker": "ARMK",
@@ -397,7 +397,7 @@
   },
   {
     "date": "2026-11-06",
-    "nav": 20.09,
+    "nav": 20.21,
     "trades": [
       {
         "ticker": "ARMK",
@@ -432,7 +432,7 @@
       {
         "ticker": "FOXA",
         "action": "SELL",
-        "shares": 0.0009,
+        "shares": 0.001,
         "value": 0.06
       },
       {
@@ -451,7 +451,7 @@
         "ticker": "SG",
         "action": "SELL",
         "shares": 0.0104,
-        "value": 0.12
+        "value": 0.13
       },
       {
         "ticker": "GOOGL",
@@ -463,7 +463,7 @@
   },
   {
     "date": "2026-10-30",
-    "nav": 19.66,
+    "nav": 19.78,
     "trades": [
       {
         "ticker": "ARMK",
@@ -516,7 +516,7 @@
       {
         "ticker": "SG",
         "action": "SELL",
-        "shares": 0.0215,
+        "shares": 0.0216,
         "value": 0.24
       },
       {
@@ -529,7 +529,7 @@
   },
   {
     "date": "2026-10-23",
-    "nav": 19.55,
+    "nav": 19.67,
     "trades": [
       {
         "ticker": "ARMK",
@@ -582,7 +582,7 @@
       {
         "ticker": "SG",
         "action": "BUY",
-        "shares": 0.004,
+        "shares": 0.0041,
         "value": 0.04
       },
       {
@@ -595,7 +595,7 @@
   },
   {
     "date": "2026-10-16",
-    "nav": 19.58,
+    "nav": 19.7,
     "trades": [
       {
         "ticker": "ARMK",
@@ -618,7 +618,7 @@
       {
         "ticker": "AMZN",
         "action": "BUY",
-        "shares": 0.0005,
+        "shares": 0.0006,
         "value": 0.14
       },
       {
